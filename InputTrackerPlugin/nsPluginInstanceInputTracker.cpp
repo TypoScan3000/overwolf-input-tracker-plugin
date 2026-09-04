@@ -33,7 +33,7 @@ nsPluginInstanceInputTracker::~nsPluginInstanceInputTracker() {
 // NOTE:
 // ------
 // Overwolf plugins should not implement windows - NPAPI will
-// probably be removed in the near feature and will be changed
+// probably be removed in the near future and will be changed
 // by a different method that will only support non-visual
 // plugins
 NPBool nsPluginInstanceInputTracker::init(NPWindow* window) {

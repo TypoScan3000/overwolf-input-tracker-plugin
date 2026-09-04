@@ -21,11 +21,11 @@
       currently support plugin isolation...
 
   4. Implement your own API interface by overriding/reimplementing 
-      nsScriptableObjectOVerwolfSample
+      nsScriptableObjectOverwolfSample
 
   
   This file holds global functions that provide our NPAPI interface
-  with the browser. This interface will then provide the script-able
+  with the browser. This interface will then provide the scriptable
   object with the specific implementation.
 
   The main flow is:
